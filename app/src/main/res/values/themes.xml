@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.FoodClub" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="SplashTheme" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/orange</item>
+        <item name="postSplashScreenTheme">@style/Theme.FoodClub</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/FoodClub_Icon</item>
+    </style>
+</resources>
